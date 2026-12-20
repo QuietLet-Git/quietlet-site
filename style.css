@@ -120,8 +120,8 @@ h2{font-size:44px;line-height:1.1;letter-spacing:-1.2px;margin:0 0 18px;font-wei
 .flow li.you em{background:rgba(233,210,156,.16);color:var(--gold)}
 .flow li.you small{color:var(--gold)}
 @keyframes in{to{opacity:1;transform:none}}
-.panel .go{color:var(--mint);font-weight:650;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
-.panel .go:hover{color:#fff}
+.panel .go{margin-top:22px;background:var(--mint);color:#1D3A35;font-weight:700;font-size:16px;text-decoration:none;display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;box-shadow:0 12px 30px -12px rgba(207,230,220,.5);transition:background .2s,transform .2s}
+.panel .go:hover{background:#fff;color:#1D3A35;transform:translateY(-2px)}
 .panel .go svg{width:18px;height:18px;transition:transform .2s}
 .panel .go:hover svg{transform:translateX(4px)}
 
@@ -360,3 +360,11 @@ footer p{margin:0}
 .flow li.you.lit em{background:#E9D29C}
 .flow .stamp{display:inline-flex;margin-top:8px;padding:3px 10px;border-radius:999px;background:rgba(207,230,220,.15);color:#CFE6DC;font-size:12.5px;font-weight:600;animation:in .4s forwards;opacity:0}
 @media (prefers-reduced-motion:reduce){.console,.step,.flow li{transition:none}}
+
+.hint{margin:-36px 0 24px;font-size:14px;color:var(--muted)}
+.tab{position:relative}
+.tab .open{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:var(--brand);background:var(--soft);opacity:0;transform:translateX(-6px);transition:all .2s}
+.tab .open svg{width:16px;height:16px}
+.tab:hover .open,.tab[aria-selected=true] .open{opacity:1;transform:none}
+.tab[aria-selected=true] .open{background:var(--mint);color:#1D3A35}
+@media (hover:none){.hint{display:none}.tab .open{opacity:1;transform:none}}
