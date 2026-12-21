@@ -380,3 +380,14 @@ h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.3px}
 /* brand 21 Dec: calm stone panels, serif panel titles */
 .yours h3,.madein h3{font-family:var(--serif);font-weight:700;letter-spacing:-.3px}
 .mc{border-color:#DDD4C9}.yours .yt p.ynote{border-color:#DDD4C9}.tg{border-color:#E4DDD3}
+
+/* 21 Dec: copyable email address in the closing band */
+.mailcopy{display:inline-flex;align-items:stretch;border:1px solid var(--edge);border-radius:999px;overflow:hidden}
+.mailcopy a{display:flex;align-items:center;padding:14px 20px 14px 24px;color:var(--onDark);font-weight:650;font-size:16px;text-decoration:none;user-select:all}
+.mailcopy a:hover{text-decoration:underline;text-underline-offset:3px}
+.mailcopy .copy{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;padding:0 20px;border-left:1px solid var(--edge);color:var(--onDark);font-size:14px;font-weight:650;transition:background .2s,color .2s}
+.mailcopy .copy svg{width:16px;height:16px}
+.mailcopy .copy:hover,.mailcopy .copy:focus-visible{background:rgba(255,255,255,.08)}
+.mailcopy .copy:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}
+.mailcopy .copy.ok{background:#D4836B;color:#13243A}
+.cta-band .mailnote{margin:18px auto 0;font-size:14px;color:var(--onDark);opacity:.7}

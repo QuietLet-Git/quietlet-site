@@ -58,7 +58,8 @@
   <p class="kicker">Get Started</p>
   <h2>See What Your Team Could Hand Over</h2>
   <p class="sub">We set up every agency personally, so we only take on a small number at a time. A 15-minute call is all it takes to find where your team's time really goes. No sales pitch.</p>
-  <div class="actions"><a class="btn primary" href="mailto:hello@quietlet.co.uk?subject=15-minute%20call">Book a 15-Minute Call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn ghost" href="mailto:hello@quietlet.co.uk">hello@quietlet.co.uk</a></div>
+  <div class="actions"><a class="btn primary" href="mailto:hello@quietlet.co.uk?subject=15-minute%20call">Book a 15-Minute Call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><div class="mailcopy"><a href="mailto:hello@quietlet.co.uk">hello@quietlet.co.uk</a><button type="button" class="copy" data-copy="hello@quietlet.co.uk" aria-label="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy</span></button></div></div>
+  <p class="mailnote">Use Gmail or Outlook in your browser? Copy our address and paste it into a new email.</p>
 </div></section>
 <footer><div class="wrap">
   <p>&copy; 2026 QuietLet. Business details are in our <a href="/privacy.html#who">Privacy and Legal Notice</a>.</p>
@@ -96,6 +97,7 @@ if(st){var items=st.querySelectorAll(".step");function sp(){var r=st.getBounding
 })();
 </script>
 
+<script>document.querySelectorAll('.copy[data-copy]').forEach(function(btn){btn.addEventListener('click',function(){var t=btn.getAttribute('data-copy'),s=btn.querySelector('span');function done(){btn.classList.add('ok');s.textContent='Copied';setTimeout(function(){btn.classList.remove('ok');s.textContent='Copy'},2200)}function fb(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){s.textContent=t}document.body.removeChild(a)}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}})})</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e6f0b483d31f406dbad6ec8b236d52ef"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
