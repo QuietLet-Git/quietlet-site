@@ -391,3 +391,7 @@ h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.3px}
 .mailcopy .copy:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}
 .mailcopy .copy.ok{background:#D4836B;color:#13243A}
 .cta-band .mailnote{margin:18px auto 0;font-size:14px;color:var(--onDark);opacity:.7}
+/* 21 Dec 23:18 Benji: Copy button in the accent colour */
+.mailcopy .copy{background:#D4836B;color:#13243A;border-left-color:#D4836B}
+.mailcopy .copy:hover,.mailcopy .copy:focus-visible{background:#DE9882}
+.mailcopy .copy.ok{background:#ECE8E1;color:#13243A}
