@@ -223,7 +223,7 @@ footer p{margin:0}
   .hero h1{font-size:42px;letter-spacing:-1.2px}
   h2{font-size:32px}
   section{padding:72px 0}
-  .top nav a:not(.cta){display:none}
+  .top nav a:not(.cta):not(.signin){display:none}
   .logo b{font-size:23px}
   .logo svg{width:34px;height:34px}
   .steps,.strip .wrap{grid-template-columns:1fr}
@@ -395,3 +395,14 @@ h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.3px}
 .mailcopy .copy{background:#D4836B;color:#13243A;border-left-color:#D4836B}
 .mailcopy .copy:hover,.mailcopy .copy:focus-visible{background:#DE9882}
 .mailcopy .copy.ok{background:#ECE8E1;color:#13243A}
+
+/* 22 Dec: demo video page */
+.demohero .vidwrap{margin-top:36px;border-radius:22px;overflow:hidden;border:1px solid var(--edge);box-shadow:0 40px 90px -40px rgba(0,0,0,.7);background:#13243A}
+.demohero video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.demohero .vidnote{margin-top:16px;font-size:14px;color:var(--onDark);opacity:.7}
+
+.top nav a.signin{color:var(--ink);font-weight:600}
+.top nav a.signin:hover{color:var(--brand)}
+.top nav a.signin,.top nav a.cta{white-space:nowrap}
+@media (max-width:640px){.top nav{gap:14px}.top nav a.signin{font-size:14px}.top nav a.cta{padding:9px 14px;font-size:14px}}
+@media (max-width:370px){.top .logo b{font-size:20px}.top .logo svg{width:26px;height:26px}.top nav{gap:10px;margin-left:10px}.top nav a.signin{font-size:13px}.top nav a.cta{padding:8px 11px;font-size:13px}}
